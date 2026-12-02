@@ -1,16 +1,7 @@
 const FOOTBALL_DATA = {
-  "updated": "30.11.2026 18:39",
+  "updated": "02.12.2026 01:34",
   "nextGames": [],
   "prevGames": [
-    {
-      "date": "31.05.2026",
-      "time": "14:00",
-      "home": "SC Kreuz Bayreuth",
-      "away": "1. FC Kirchleus",
-      "liga": "Kreisklasse",
-      "score": "1:2",
-      "result": "loss"
-    },
     {
       "date": "03.06.2026",
       "time": "18:30",

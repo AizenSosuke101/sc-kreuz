@@ -1,16 +1,7 @@
 const FOOTBALL_DATA = {
-  "updated": "03.12.2026 06:32",
+  "updated": "04.12.2026 14:28",
   "nextGames": [],
   "prevGames": [
-    {
-      "date": "03.06.2026",
-      "time": "18:30",
-      "home": "SC Kreuz Bayreuth",
-      "away": "SV Fortuna Untersteinach",
-      "liga": "Kreisklasse",
-      "score": "1:9",
-      "result": "loss"
-    },
     {
       "date": "20.06.2026",
       "time": "13:00",

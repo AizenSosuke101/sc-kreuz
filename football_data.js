@@ -1,5 +1,5 @@
 const FOOTBALL_DATA = {
-  "updated": "07.12.2026 18:44",
+  "updated": "08.12.2026 17:50",
   "nextGames": [],
   "prevGames": [
     {

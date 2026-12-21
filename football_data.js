@@ -1,24 +1,7 @@
 const FOOTBALL_DATA = {
-  "updated": "20.12.2026 11:46",
+  "updated": "21.12.2026 14:32",
   "nextGames": [],
   "prevGames": [
-    {
-      "date": "20.06.2026",
-      "time": "13:00",
-      "home": "(SG) FC Ludwigschorgast/​1. FC Kupferberg III - Kinderfestival",
-      "away": "SC Kreuz Bayreuth II",
-      "liga": "Kinderfußball",
-      "result": null
-    },
-    {
-      "date": "20.06.2026",
-      "time": "13:45",
-      "home": "(SG) Röhrenhof",
-      "away": "SC Kreuz Bayreuth",
-      "liga": "Gruppe",
-      "score": "2:4",
-      "result": "win"
-    },
     {
       "date": "02.07.2026",
       "time": "17:30",
